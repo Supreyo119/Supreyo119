@@ -23,25 +23,6 @@ My work focuses on building intelligent systems that combine perception, control
 
 ---
 
-## 🚀 Selected Research Projects
-
-### 🧠 Human-Aware Robotic Control System (Current RA Project)
-Hybrid EEG–EMG based prosthetic hand control system using machine learning for intent decoding and motor control modeling.
-
----
-
-### 🤖 Autonomous Navigation with RRT / RRT*
-Self-driving robotic system using sampling-based path planning integrated with deep learning for dynamic environment adaptation (ROS2 + Gazebo).
-
----
-
-### 👁️ Vision-Based Structural Inspection Robot
-Ultra low-cost wall-climbing robot with real-time crack detection using YOLOv8 and CNN-based classification for infrastructure monitoring.
-
----
-
-### 🧬 EEG Signal Classification for Neurological Analysis
-Deep learning-based EEG classification system for biomedical signal interpretation and feature extraction.
 
 ---
 
